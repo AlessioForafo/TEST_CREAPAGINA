@@ -75,10 +75,10 @@ Project:
    Module: FTOptix.S7TCP.Net
    Version: 1.0
  Statistics:
-  TotalNodeCount: 4710
-  Objects: 434
+  TotalNodeCount: 4693
+  Objects: 428
   ObjectTypes: 20
-  Variables: 4248
+  Variables: 4237
   VariableTypes: 0
   DataTypes: 0
   Methods: 8

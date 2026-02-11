@@ -22,6 +22,7 @@ using FTOptix.Core;
 using System.IO;
 using EventHandler = FTOptix.CoreBase.EventHandler;
 using FTOptix.Report;
+using System.Windows.Input;
 #endregion
 
 public class CreaPag_Pulsanti : BaseNetLogic
@@ -101,18 +102,37 @@ public class CreaPag_Pulsanti : BaseNetLogic
                 // AliasNode : "/Model/MOTOR_INVERTER/FAN-01"
                 // AliasNode : "/Model/MOTOR_INVERTER/" + values[0]
 
-                //MakeEventHandler( // Add the GeneratePdf method to the button
-                //myButton, // Object where to create the method
-                //FTOptix.UI.ObjectTypes.MouseClickEvent, // Method to be created
-                ////InformationModel.GetObject(FTOptix.CoreBase.Objects.CoreCommands),
-                //UICommands.OpenDialog,
-                //"Set", // Object pointer where to call the method
-                //new List<Tuple<string, NodeId, object>> // Method arguments
-                //{
-                //    // Each row is a tuple, each tuple contains a string (name of the argument), a NodeId (DataType) and an Object (value)
-                //    new("Dialog", FTOptix.Core.DataTypes.VariablePointer, NodeId.Empty),
-                //    new("Alias", FTOptix.Core.DataTypes.VariablePointer, NodeId.Empty)
-                //});
+                // Optix Commands are located under /Root/Objects/Commands in the Information Model
+                var uiCommands = InformationModel.Get(OpcUa.Objects.ObjectsFolder).Get("Commands/UICommands");
+
+                var motorePuntato = Project.Current.Get("Model/MOTOR_INVERTER/" + values[0]);
+                if (motorePuntato == null)              
+                {
+                    Log.Error("Motore " + values[0] + " non trovato!");
+                }
+
+                var parentItemArgument = CreateBaseVariableArgument("ParentItem", OpcUa.DataTypes.NodeId, ValueRank.Scalar, NodeId.Empty);
+                // Create event handler for the button click to open the dialog with the specified arguments
+                _ = MakeEventHandler(
+                        myButton, // Object where to create the method
+                        FTOptix.UI.ObjectTypes.MouseClickEvent, // Method to be created
+                        uiCommands, // Object pointer where to call the method
+                        "OpenDialog", // Name of the method to call
+                        new List<IUAVariable> // Input arguments
+                        {
+                            // Each row is a tuple, each tuple contains a string (name of the argument), a NodeId (DataType) and an Object (value)
+                            CreateBaseVariableArgument("Dialog", OpcUa.DataTypes.NodeId, ValueRank.Scalar, dialogType.NodeId),
+                            // Argument 2 AliasNode (if is multiple need to create an array of NodeId)
+                              CreateBaseVariableArgument("AliasNode", OpcUa.DataTypes.NodeId, ValueRank.ScalarOrOneDimension, new NodeId[]{motorePuntato.NodeId}),
+                    // Argument 3 ParentItem (is with DynamicLink)
+                   parentItemArgument
+                        },
+                        new List<IUAVariable> // Output arguments
+                        {
+                    CreateBaseVariableArgument("DialogNodeId", OpcUa.DataTypes.NodeId, ValueRank.Scalar, null)
+                        });
+                // Create DynamicLink for ParentItem argument to link correctly the button in the dialog hierarchy
+                CreateDynamicLinkVariableArgument(myButton, parentItemArgument, DynamicLinkPath.MakeRelativePath(parentItemArgument, myButton));
 
 
                 // Aggiungi il pulsante alla pagina
