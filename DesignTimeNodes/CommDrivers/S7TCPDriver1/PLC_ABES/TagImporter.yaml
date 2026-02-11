@@ -1,0 +1,14 @@
+Name: TagImporter
+Type: S7TagImporter
+OwnerId: ns=2;g=0db0576ff7c53c6a91e263f933ed4b42
+Children:
+- Name: IgnoredPLCItems
+  Type: BaseDataVariableType
+  DataType: BaseDataType
+  ValueRank: OneDimension
+  ArrayDimensions: [0]
+- Name: IgnoredHMIItems
+  Type: BaseDataVariableType
+  DataType: NodeId
+  ValueRank: OneDimension
+  ArrayDimensions: [0]

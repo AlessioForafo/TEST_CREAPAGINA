@@ -1,0 +1,13 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: Operatori
+  Id: g=f06994f9be28cede2704ad37aebbcc56
+  Type: GroupType
+- Name: CapoTurno
+  Id: g=225fb2822412a7b7f147d5a93412ed49
+  Type: GroupType
+- Name: Amministratori
+  Id: g=b9e858f8ceb73aaad6fbbeb6af61513a
+  Type: GroupType

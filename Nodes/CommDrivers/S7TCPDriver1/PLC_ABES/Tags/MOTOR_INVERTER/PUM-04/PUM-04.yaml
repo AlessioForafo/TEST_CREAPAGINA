@@ -1,0 +1,410 @@
+Name: 'PUM-04'
+Type: FolderType
+Children:
+- Name: 'PUM-04_Man_Mode'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 2
+- Name: 'PUM-04_Start_Man'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Stop_Man'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: 'PUM-04_RESET_Partial'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 3
+- Name: 'PUM-04_RESET_Total'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 4
+- Name: 'PUM-04_Actual_speed'
+  Type: S7TCPTag
+  DataType: Float
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 872
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Actual_torque'
+  Type: S7TCPTag
+  DataType: Float
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 880
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Rif_Man'
+  Type: S7TCPTag
+  DataType: Float
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 864
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Stato'
+  Type: S7TCPTag
+  DataType: Byte
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 834
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Hours_Maintenance_Msg'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 844
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Hours_Maintenance'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 842
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Hours_Remain'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 846
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'PUM-04_Hours_Total'
+  Type: S7TCPTag
+  DataType: Int32
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 856
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32

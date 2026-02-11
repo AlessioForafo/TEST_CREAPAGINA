@@ -1,0 +1,21 @@
+Name: NetLogic
+Type: NetLogicCategoryFolder
+Children:
+- Name: CreaPag_Pulsanti
+  Type: NetLogic
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Class: Method
+    Name: Crea
+- Name: CreaPag_Pulsanti_Semplificata
+  Type: NetLogic
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Class: Method
+    Name: Crea

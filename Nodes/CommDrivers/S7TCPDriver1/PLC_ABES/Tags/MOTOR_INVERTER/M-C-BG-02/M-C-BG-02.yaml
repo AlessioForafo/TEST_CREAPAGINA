@@ -1,0 +1,410 @@
+Name: 'M-C-BG-02'
+Type: FolderType
+Children:
+- Name: 'M-C-BG-02_Man_Mode'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 2
+- Name: 'M-C-BG-02_Start_Man'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Stop_Man'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: 'M-C-BG-02_RESET_Partial'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 3
+- Name: 'M-C-BG-02_RESET_Total'
+  Type: S7TCPTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 4
+- Name: 'M-C-BG-02_Actual_speed'
+  Type: S7TCPTag
+  DataType: Float
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 352
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Actual_torque'
+  Type: S7TCPTag
+  DataType: Float
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 360
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Rif_Man'
+  Type: S7TCPTag
+  DataType: Float
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 344
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Stato'
+  Type: S7TCPTag
+  DataType: Byte
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 314
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Hours_Maintenance_Msg'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 324
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Hours_Maintenance'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 322
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Hours_Remain'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 326
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: 'M-C-BG-02_Hours_Total'
+  Type: S7TCPTag
+  DataType: Int32
+  Children:
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 336
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32

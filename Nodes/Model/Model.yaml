@@ -1,0 +1,55 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Motor_Inverter1
+  Id: g=024b752425ab2fa30a820d7fd9bbcce7
+  Supertype: BaseObjectType
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "motore rr"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "testo del motore"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+- File: MOTOR_INVERTER/MOTOR_INVERTER.yaml

@@ -1,0 +1,3244 @@
+Name: MOTOR_INVERTER
+Type: FolderType
+Children:
+- Name: 'FAN-01'
+  Id: g=6d5a8253ab8bd3b9a426edf35f79ba6e
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "FAN-01"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "SOFFIANTE PRECOMBUSTORE"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-01/FAN-01_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'FAN-02'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "FAN-02"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "VENTILATORE DI CODA"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-02/FAN-02_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'FAN-03'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "FAN-03"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "VENTILATORE 1 TORRE"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-03/FAN-03_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'FAN-04'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "FAN-04"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "VENTILATORE 2 TORRE"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-04/FAN-04_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'FAN-SABBIA'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "FAN-SABBIA"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "VENTILATORE RISALITA SABBIA"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/FAN-SABBIA/FAN-SABBIA_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BG-01'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BG-01"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "COCLEA LENTA BIOMASSA"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-01/M-C-BG-01_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BG-02'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BG-02"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "COCLEA VELOCE BIOMASSA "
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-02/M-C-BG-02_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BG-04A'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BG-04A"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "COCLEA VERTICALE SABBIA CENERI"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04A/M-C-BG-04A_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BG-04B'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BG-04B"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "TRAMOGGIA CARICO ALTRO MATERIALE"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04B/M-C-BG-04B_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BG-04C'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BG-04C"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "COCLEA BIOMASSA DA DRY-01"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BG-04C/M-C-BG-04C_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BH-01'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BH-01"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "COCLEA CENERI SCARICO LETTO FLUIDIZZATO"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BH-01/M-C-BH-01_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'M-C-BL-01'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "M-C-BL-01"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "COCLEA SABBIA CARICO PRECOMBUSTORE"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/M-C-BL-01/M-C-BL-01_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'P-OD-01'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "P-OD-01"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "POMPA OLIO DIATERMICO"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-01/P-OD-01_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'P-OD-02'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "P-OD-02"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "POMPA RIEMPIMENTO OLIO DIATERMICO"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/P-OD-02/P-OD-02_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'PUM-01'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "PUM-01"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "POMPA ACQUA CALDA"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-01/PUM-01_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'PUM-02'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "PUM-02"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "POMPA ACQUA FREDDA"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-02/PUM-02_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'PUM-04'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "PUM-04"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "POMPA SCRUBBER"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-04/PUM-04_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: 'PUM-05'
+  Type: Motor_Inverter
+  Children:
+  - Name: NAME
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "PUM-05"
+  - Name: Descr
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "POMPA RAFFREDDAMENTO SCRUBBER"
+  - Name: Man_Mode
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Man_Mode"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Start_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Start_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stop_Man
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Stop_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Partial
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_RESET_Partial"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: RESET_Total
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_RESET_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_speed
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Actual_speed"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Actual_torque
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Actual_torque"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Rif_Man
+    Type: BaseDataVariableType
+    DataType: Float
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Rif_Man"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Stato
+    Type: BaseDataVariableType
+    DataType: Byte
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Stato"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance_Msg
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Hours_Maintenance_Msg"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Maintenance
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Hours_Maintenance"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Remain
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Hours_Remain"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Hours_Total
+    Type: BaseDataVariableType
+    DataType: Int32
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/S7TCPDriver1/PLC_ABES/Tags/MOTOR_INVERTER/PUM-05/PUM-05_Hours_Total"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2

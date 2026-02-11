@@ -1,0 +1,478 @@
+Name: 'FAN-01'
+Type: FolderType
+Children:
+- Name: 'FAN-01_Man_Mode'
+  Type: S7TCPTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 2
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Start_Man'
+  Type: S7TCPTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Stop_Man'
+  Type: S7TCPTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_RESET_Partial'
+  Type: S7TCPTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 3
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_RESET_Total'
+  Type: S7TCPTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 311
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 4
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Actual_speed'
+  Type: S7TCPTag
+  DataType: Float
+  Value: 1.0
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 40
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Actual_torque'
+  Type: S7TCPTag
+  DataType: Float
+  Value: 1.0
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 48
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Rif_Man'
+  Type: S7TCPTag
+  DataType: Float
+  Value: 1.0
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Stato'
+  Type: S7TCPTag
+  DataType: Byte
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 2
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Hours_Maintenance_Msg'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Hours_Maintenance'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 10
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Hours_Remain'
+  Type: S7TCPTag
+  DataType: Int16
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 14
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: 'FAN-01_Hours_Total'
+  Type: S7TCPTag
+  DataType: Int32
+  Children:
+  - Name: BlockNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 310
+  - Name: Position
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 24
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: MemoryArea
+  - Name: Encoding
+    Type: BaseDataVariableType
+    DataType: Encoding
+  - Name: MaximumLength
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 254
+  - Name: CounterNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: TimerNumber
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: Bit
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: StartArrayIndex
+    Type: BaseDataVariableType
+    DataType: UInt32
+    ValueRank: OneDimension
+    ArrayDimensions: [0]

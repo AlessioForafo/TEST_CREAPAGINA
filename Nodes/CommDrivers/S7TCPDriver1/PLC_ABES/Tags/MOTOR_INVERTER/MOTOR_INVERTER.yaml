@@ -1,0 +1,21 @@
+Name: MOTOR_INVERTER
+Type: FolderType
+Children:
+- File: 'FAN-01/FAN-01.yaml'
+- File: 'FAN-02/FAN-02.yaml'
+- File: 'FAN-03/FAN-03.yaml'
+- File: 'FAN-04/FAN-04.yaml'
+- File: 'FAN-SABBIA/FAN-SABBIA.yaml'
+- File: 'M-C-BG-01/M-C-BG-01.yaml'
+- File: 'M-C-BG-02/M-C-BG-02.yaml'
+- File: 'M-C-BG-04A/M-C-BG-04A.yaml'
+- File: 'M-C-BG-04B/M-C-BG-04B.yaml'
+- File: 'M-C-BG-04C/M-C-BG-04C.yaml'
+- File: 'M-C-BH-01/M-C-BH-01.yaml'
+- File: 'M-C-BL-01/M-C-BL-01.yaml'
+- File: 'P-OD-01/P-OD-01.yaml'
+- File: 'P-OD-02/P-OD-02.yaml'
+- File: 'PUM-01/PUM-01.yaml'
+- File: 'PUM-02/PUM-02.yaml'
+- File: 'PUM-04/PUM-04.yaml'
+- File: 'PUM-05/PUM-05.yaml'
