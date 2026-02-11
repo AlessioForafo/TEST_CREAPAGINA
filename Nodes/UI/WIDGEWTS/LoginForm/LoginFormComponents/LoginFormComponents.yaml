@@ -727,6 +727,9 @@ Children:
               ValueRank: OneDimension
               ArrayDimensions: [0]
               Value: [{"TypeId":{"Id":296},"Body":{"Name":"resultCode","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+          - Class: Reference
+            Target: g=74e4e585e8a2a5b3d37250978fc5e754
+            Direction: Forward
         - Name: Message
           Type: BaseDataVariableType
           DataType: String
@@ -1127,6 +1130,7 @@ Children:
       Children:
       - Class: Method
         Name: SetOutputMessage
+        Id: g=74e4e585e8a2a5b3d37250978fc5e754
         Children:
         - Name: ns=0;InputArguments
           Type: BaseVariableType

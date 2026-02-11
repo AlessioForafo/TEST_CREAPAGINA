@@ -33,7 +33,7 @@ public class CreaPag_Pulsanti : BaseNetLogic
         var targetPage = Project.Current.Get("UI/Screen1");
         var dialogType = Project.Current.Get<DialogType>("UI/WIDGEWTS/Motor_inverter_Popup");
         var motorNode = Project.Current.Get("Model/MOTOR_INVERTER/FAN-01");
-                                      
+
 
         if (targetPage == null)
         {
@@ -73,11 +73,11 @@ public class CreaPag_Pulsanti : BaseNetLogic
                 // Split the line into an array of values
                 var values = line.Split(';');
 
-                
+
 
                 // Crea il pulsante
                 var myButton = InformationModel.MakeObject<Button>("Button_" + values[0]);
-                
+
                 // proprietà del pulsante
                 myButton.Text = values[0] + "\r\n" + values[1];
                 myButton.Width = 150;
@@ -118,7 +118,7 @@ public class CreaPag_Pulsanti : BaseNetLogic
                 // Aggiungi il pulsante alla pagina
                 myVerticalLayout.Add(myButton);
 
-               
+
 
                 count++;
             }
@@ -134,9 +134,10 @@ public class CreaPag_Pulsanti : BaseNetLogic
     private FTOptix.CoreBase.EventHandler MakeEventHandler(
         IUANode parentNode, // The parent node to which the event handler is to be added
         NodeId listenEventTypeId, // The NodeID of the event to be listened
-        IUAObject callingObject, // The object on which the method is to be called
+        IUANode callingObject, // The object on which the method is to be called
         string methodName, // The name of the method to be called
-        List<Tuple<string, NodeId, object>> arguments = null // List of input arguments (name, data type NodeID, value)
+        List<IUAVariable> inputArguments = null, // List of input arguments (name, data type NodeID, value)
+        List<IUAVariable> outputArguments = null // List of output arguments (name, data type NodeID, value)
     )
     {
         // Create event handler object
@@ -162,30 +163,86 @@ public class CreaPag_Pulsanti : BaseNetLogic
         methodNameVariable.Value = methodName;
         methodContainer.Add(methodNameVariable);
 
-        if (arguments != null)
-            CreateInputArguments(methodContainer, arguments);
+        if (inputArguments != null)
+            CreateArguments(methodContainer, "InputArguments", inputArguments);
 
+        if (outputArguments != null)
+            CreateArguments(methodContainer, "OutputArguments", outputArguments);
         return eventHandler;
     }
 
-    private void CreateInputArguments(
-        IUANode methodContainer,
-        List<Tuple<string, NodeId, object>> arguments)
+    private void CreateArguments(IUANode methodContainer, string objectArgumentBrowseName, List<IUAVariable> arguments)
     {
-        IUAObject inputArguments = InformationModel.MakeObject("InputArguments");
-        methodContainer.Add(inputArguments);
-
+        IUAObject objectArguments = InformationModel.MakeObject(objectArgumentBrowseName);
+        methodContainer.Add(objectArguments);
         foreach (var arg in arguments)
         {
-            var argumentVariable = inputArguments.Context.NodeFactory.MakeVariable(
-                NodeId.Random(inputArguments.NodeId.NamespaceIndex),
-                arg.Item1,
-                arg.Item2,
-                OpcUa.VariableTypes.BaseDataVariableType,
-                false,
-                arg.Item3);
-
-            inputArguments.Add(argumentVariable);
+            objectArguments.Add(arg);
         }
+    }
+
+    private IUAVariable CreateBaseVariableArgument(string browseName, NodeId dataType, ValueRank rank, object value)
+    {
+        IUAVariable variableArgument = InformationModel.MakeVariable(browseName, dataType, OpcUa.VariableTypes.BaseDataVariableType);
+        variableArgument.ValueRank = rank;
+        if (value != null)
+            variableArgument.Value = new UAValue(value);
+        return variableArgument;
+    }
+
+    private void CreateDynamicLinkVariableArgument(IUANode targetNode, IUAVariable argumentVariable, string path)
+    {
+        var dynamicLink = InformationModel.MakeVariable<DynamicLink>("DynamicLink", FTOptix.Core.DataTypes.NodePath);
+        dynamicLink.Value = path;
+        argumentVariable.Refs.AddReference(FTOptix.CoreBase.ReferenceTypes.HasDynamicLink, dynamicLink);
+    }
+
+    [ExportMethod]
+    public void CreaTest()
+    {
+        var container = Project.Current.Get<RowLayout>("UI/MainWindow/HorizontalLayout1");
+        var button = InformationModel.MakeObject<Button>("TestButton");
+        button.Text = "Test Button";
+        button.VerticalAlignment = VerticalAlignment.Stretch;
+        // Optix Commands are located under /Root/Objects/Commands in the Information Model
+        var uiCommands = InformationModel.Get(OpcUa.Objects.ObjectsFolder).Get("Commands/UICommands");
+        // Get the arguments for test (is DialogBox1 with 3 alias)
+        var targetDialog = Project.Current.Get<DialogType>("UI/WIDGEWTS/DialogBox1");
+        // Get the objects to be linked as arguments in the method (alias)
+        var targetAlias = Project.Current.Get("Model/MOTOR_INVERTER/FAN-01");
+        var targetAlias2 = Project.Current.Get("Model/MOTOR_INVERTER/FAN-02");
+        var targetAlias3 = Project.Current.Get("Model/MOTOR_INVERTER/FAN-03");
+        // For OpenDialog a ParentItem argument is needed to link the button in the dialog hierarchy, 
+        // so we create it as base variable argument and then we will link it with DynamicLink for generate a relative path
+        var parentItemArgument = CreateBaseVariableArgument("ParentItem", OpcUa.DataTypes.NodeId, ValueRank.Scalar, NodeId.Empty);
+        // Create event handler for the button click to open the dialog with the specified arguments
+        _ = MakeEventHandler(
+                button, // Object where to create the method
+                FTOptix.UI.ObjectTypes.MouseClickEvent, // Method to be created
+                uiCommands, // Object pointer where to call the method
+                "OpenDialog", // Name of the method to call
+                new List<IUAVariable> // Input arguments
+                {
+                   // Each row is a tuple, each tuple contains a string (name of the argument), a NodeId (DataType) and an Object (value)
+                   CreateBaseVariableArgument("Dialog", OpcUa.DataTypes.NodeId, ValueRank.Scalar, targetDialog.NodeId),
+                   // Argument 2 AliasNode (if is multiple need to create an array of NodeId)
+                   CreateBaseVariableArgument("AliasNode", OpcUa.DataTypes.NodeId, ValueRank.ScalarOrOneDimension, new NodeId[]{targetAlias.NodeId, targetAlias2.NodeId, targetAlias3.NodeId}),
+                    // Argument 3 ParentItem (is with DynamicLink)
+                   parentItemArgument
+                },
+                new List<IUAVariable> // Output arguments
+                {
+                    CreateBaseVariableArgument("DialogNodeId", OpcUa.DataTypes.NodeId, ValueRank.Scalar, null)
+                });
+        // Create DynamicLink for ParentItem argument to link correctly the button in the dialog hierarchy
+        CreateDynamicLinkVariableArgument(button, parentItemArgument, DynamicLinkPath.MakeRelativePath(parentItemArgument, button));
+        // if the button already exists in the container, it will not be added again
+        if (container.Get(button.BrowseName) != null)
+        {
+            Log.Warning("DesignTimeLogic", $"Il pulsante {button.BrowseName} esiste già nel container.");
+            return;
+        }
+        // Add the button to the container
+        container.Add(button);       
     }
 }

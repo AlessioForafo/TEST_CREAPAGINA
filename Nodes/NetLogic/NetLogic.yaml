@@ -10,6 +10,8 @@ Children:
     Value: 180
   - Class: Method
     Name: Crea
+  - Class: Method
+    Name: CreaTest
 - Name: CreaPag_Pulsanti_Semplificata
   Type: NetLogic
   Children:
